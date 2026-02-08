@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-Powered Android Malware Detection System - Protect your devices with cutting-edge cybersecurity technology">
+    <title>Android Malware Detection</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="icon" type="image/png" href="/static/favicon.jpg">
+</head>
+<body>
+    <div class="cyber-grid"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar">
+        <a href="/" class="logo">MsDroid<span style="color: var(--neon-purple);"></span></a>
+        <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#tech" class="nav-link">Tech Stack</a>
+            <a href="#team" class="nav-link">Team</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="/auth" class="btn btn-outline" data-testid="btn-login">Login</a>
+        </div>
+    </nav>
+
+    <!-- <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">NEXT-GEN SECURITY</span>
+            <h1 class="hero-title glitch">Android Malware Detection</h1>
+            <p class="hero-subtitle">Protect your Android devices with our cutting-edge artificial intelligence system. Real-time threat detection, deep analysis, and comprehensive protection.</p>
+            <div class="hero-buttons">
+                <a href="/auth" class="btn btn-primary btn-large" data-testid="btn-get-started">Get Started</a>
+                <a href="#features" class="btn btn-outline btn-large">Learn More</a>
+            </div>
+        </div>
+    </section> -->
+    <section class="hero">
+    <div class="hero-content">
+        <span class="hero-badge">CYBER SECURITY</span>
+
+        <h1 class="hero-title glitch">
+            Interpretable Android Malware Detection
+        </h1>
+
+        <p class="hero-subtitle">
+            A snippet-based framework using Graph Neural Networks and
+            adversarial defense to detect Android malware with high accuracy
+            and explainability.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/auth" class="btn btn-primary btn-large">
+                Get Started
+            </a>
+
+            <a href="#about" class="btn btn-outline btn-large">
+                View Project
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- <section id="about">
+        <h2 class="section-title">About CyberShield AI</h2>
+        <p class="section-subtitle">Revolutionary AI technology designed to protect Android devices from evolving malware threats</p>
+        <div class="glass-card" style="max-width: 800px; margin: 0 auto;">
+            <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">
+                CyberShield AI leverages advanced machine learning algorithms to detect and neutralize Android malware in real-time. Our system analyzes application behavior, network traffic, and code patterns to identify threats before they can cause harm. With a database of over 10 million malware signatures and continuous learning capabilities, we provide unparalleled protection for your mobile devices.
+            </p>
+        </div>
+    </section> -->
+
+    <section id="about">
+    <h2 class="section-title">About Our Project</h2>
+
+    <p class="section-subtitle">
+        Android Malware Detection
+    </p>
+
+    <div class="glass-card" style="max-width: 900px; margin: 0 auto;">
+        <p style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">
+
+            Our project proposes a multi-stage Android malware detection
+            system based on static analysis, API call graph construction,
+            and snippet-level behavior analysis.
+
+            <br><br>
+
+            By using Graph Neural Networks (GNNs), adversarial modeling,
+            and explainable  techniques, the system provides accurate,
+            robust, and interpretable malware detection.
+
+            <br><br>
+
+            The framework improves resistance against graph poisoning
+            attacks and enables security analysts to localize malicious
+            code regions effectively.
+
+        </p>
+    </div>
+</section>
+
+
+    <!-- <section id="features">
+        <h2 class="section-title">Powerful Features</h2>
+        <p class="section-subtitle">Advanced capabilities to keep your devices secure</p>
+        <div class="features-grid">
+            <div class="glass-card feature-card">
+                <span class="feature-icon">🧠</span>
+                <h3 class="feature-title">AI-Powered Detection</h3>
+                <p class="feature-desc">Deep learning models trained on millions of malware samples for accurate threat identification.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <span class="feature-icon">⚡</span>
+                <h3 class="feature-title">Real-Time Analysis</h3>
+                <p class="feature-desc">Instant scanning and threat detection without impacting device performance.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <span class="feature-icon">🔒</span>
+                <h3 class="feature-title">Zero-Day Protection</h3>
+                <p class="feature-desc">Behavioral analysis catches new threats before signatures are available.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <span class="feature-icon">📊</span>
+                <h3 class="feature-title">Detailed Reports</h3>
+                <p class="feature-desc">Comprehensive analysis reports with threat classification and remediation steps.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <span class="feature-icon">🌐</span>
+                <h3 class="feature-title">Cloud Integration</h3>
+                <p class="feature-desc">Seamless cloud-based scanning for enhanced accuracy and faster updates.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <span class="feature-icon">🛡️</span>
+                <h3 class="feature-title">App Sandboxing</h3>
+                <p class="feature-desc">Isolate suspicious applications to prevent system-wide infections.</p>
+            </div>
+        </div>
+    </section> -->
+    <section id="features">
+    <h2 class="section-title">System Features</h2>
+
+    <p class="section-subtitle">
+        Advanced AI-based Malware Detection Capabilities
+    </p>
+
+    <div class="features-grid">
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">📂</span>
+            <h3 class="feature-title">Static APK Analysis</h3>
+            <p class="feature-desc">
+                Extracts permissions, APIs, and Smali code from Android apps.
+            </p>
+        </div>
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">🕸️</span>
+            <h3 class="feature-title">API Call Graph</h3>
+            <p class="feature-desc">
+                Constructs graphs representing application behavior.
+            </p>
+        </div>
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">✂️</span>
+            <h3 class="feature-title">Snippet Extraction</h3>
+            <p class="feature-desc">
+                Identifies suspicious subgraphs around sensitive APIs.
+            </p>
+        </div>
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">🤖</span>
+            <h3 class="feature-title">GNN Classification</h3>
+            <p class="feature-desc">
+                Uses Graph Neural Networks for malware prediction.
+            </p>
+        </div>
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">🛡️</span>
+            <h3 class="feature-title">Adversarial Defense</h3>
+            <p class="feature-desc">
+                Protects against graph poisoning attacks.
+            </p>
+        </div>
+
+        <div class="glass-card feature-card">
+            <span class="feature-icon">🔍</span>
+            <h3 class="feature-title">Explainable </h3>
+            <p class="feature-desc">
+                Provides transparent and interpretable predictions.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- <section id="tech">
+        <h2 class="section-title">Tech Stack</h2>
+        <p class="section-subtitle">Built with cutting-edge technologies</p>
+        <div class="tech-stack">
+            <div class="glass-card tech-item">
+                <span class="tech-icon">🐍</span>
+                <span class="tech-name">Python</span>
+            </div>
+            <div class="glass-card tech-item">
+                <span class="tech-icon">🔥</span>
+                <span class="tech-name">Flask</span>
+            </div>
+            <div class="glass-card tech-item">
+                <span class="tech-icon">🐘</span>
+                <span class="tech-name">PostgreSQL</span>
+            </div>
+            <div class="glass-card tech-item">
+                <span class="tech-icon">🤖</span>
+                <span class="tech-name">TensorFlow</span>
+            </div>
+            <div class="glass-card tech-item">
+                <span class="tech-icon">📱</span>
+                <span class="tech-name">Streamlit</span>
+            </div>
+            <div class="glass-card tech-item">
+                <span class="tech-icon">☁️</span>
+                <span class="tech-name">Docker</span>
+            </div>
+        </div>
+    </section> -->
+    <section id="tech">
+    <h2 class="section-title">Technology Stack</h2>
+
+    <p class="section-subtitle">
+        Tools and Frameworks Used
+    </p>
+
+    <div class="tech-stack">
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">🐍</span>
+            <span class="tech-name">Python</span>
+        </div>
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">🧠</span>
+            <span class="tech-name">PyTorch</span>
+        </div>
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">🕸️</span>
+            <span class="tech-name">PyTorch Geometric</span>
+        </div>
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">📱</span>
+            <span class="tech-name">Androguard</span>
+        </div>
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">🔥</span>
+            <span class="tech-name">Flask</span>
+        </div>
+
+        <div class="glass-card tech-item">
+            <span class="tech-icon">🗄️</span>
+            <span class="tech-name">MySQL</span>
+        </div>
+
+    </div>
+</section>
+
+
+    <section id="team">
+        <h2 class="section-title">Our Team</h2>
+        <p class="section-subtitle">Expert cybersecurity professionals and AI researchers</p>
+        <div class="team-grid">
+            <a href="https://linkedin.com/in/rohith-b-2319412a1" target="_blank" class="card-link">
+            <div class="glass-card team-card">
+                <div class="team-avatar">RB</div>
+                <h3 class="team-name">Rohith B</h3>
+                <p class="team-role">Register Number</p>
+                <p class="team-bio">2022103047</p>
+            </div>
+            </a>
+            <a href="https://linkedin.com/in/elumalai-d-23342a286" target="_blank" class="card-link">
+            <div class="glass-card team-card">
+                <div class="team-avatar">ED</div>
+                <h3 class="team-name">Elumalai D</h3>
+                <p class="team-role">Register Number</p>
+                <p class="team-bio">2022103555</p>
+            </div>
+            </a>
+            <a href="https://www.linkedin.com/in/adithya-arumugam3572"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="card-link">
+
+    <div class="glass-card team-card">
+        <div class="team-avatar">AA</div>
+        <h3 class="team-name">Adithya A</h3>
+        <p class="team-role">Register Number</p>
+        <p class="team-bio">2022103572</p>
+    </div>
+
+</a>
+
+            <a href="#" target="_blank" class="card-link">
+            <div class="glass-card team-card">
+                <div class="team-avatar">KS</div>
+                <h3 class="team-name">Kanishkar S</h3>
+                <p class="team-role">Register Number</p>
+                <p class="team-bio">2022103713</p>
+            </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Get in touch for inquiries or support</p>
+        <form class="contact-form glass-card" id="contact-form" data-testid="form-contact">
+            <div class="form-group">
+                <label class="form-label" for="name">Name</label>
+                <input type="text" class="form-input" id="name" placeholder="Your name" required data-testid="input-name">
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" class="form-input" id="email" placeholder="your@email.com" required data-testid="input-email">
+            </div>
+            <div class="form-group">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-input" id="message" placeholder="How can we help you?" required data-testid="input-message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;" data-testid="btn-send-message">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Team<span style="color: var(--neon-purple);">16</span></div>
+        <p class="footer-text">Protecting the digital world, one device at a time.</p>
+        <div class="footer-links">
+            <a href="#" class="footer-link">Privacy Policy</a>
+            <a href="#" class="footer-link">Terms of Service</a>
+            <a href="#" class="footer-link">Documentation</a>
+        </div>
+        <p class="footer-text" style="margin-top: 1.5rem;">© 2026 Team16. All rights reserved.</p>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

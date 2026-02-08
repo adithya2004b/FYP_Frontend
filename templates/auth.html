@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CyberShield AI</title>
+    <link rel="stylesheet" href="/static/css/auth.css">
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+</head>
+<body>
+    <div class="cyber-grid"></div>
+    <div class="particles-auth" id="particles"></div>
+
+    <div class="auth-container">
+        <a href="/" class="back-link">← Back to Home</a>
+
+        <div class="auth-card" id="login-card">
+            <div class="auth-header">
+                <div class="auth-logo">CYBERSHIELD<span style="color: #bc13fe;">AI</span></div>
+                <h1 class="auth-title">Welcome Back</h1>
+                <p class="auth-subtitle">Sign in to access your dashboard</p>
+            </div>
+
+            <div class="error-message" id="login-error" data-testid="text-login-error"></div>
+
+            <form id="login-form" data-testid="form-login">
+                <div class="form-group">
+                    <span class="form-icon">👤</span>
+                    <input type="text" class="form-input" id="login-username" placeholder=" " required data-testid="input-login-username">
+                    <label class="form-label">Username</label>
+                </div>
+                <div class="form-group">
+                    <span class="form-icon">🔒</span>
+                    <input type="password" class="form-input" id="login-password" placeholder=" " required data-testid="input-login-password">
+                    <label class="form-label">Password</label>
+                </div>
+                <button type="submit" class="btn-auth" id="login-btn" data-testid="btn-login-submit">
+                    <span class="loader"></span>
+                    <span class="btn-text">Sign In</span>
+                </button>
+            </form>
+
+            <div class="auth-switch">
+                Don't have an account? <a href="#" id="show-register" data-testid="link-show-register">Create one</a>
+            </div>
+        </div>
+
+        <div class="auth-card" id="register-card" style="display: none;">
+            <div class="auth-header">
+                <div class="auth-logo">CYBERSHIELD<span style="color: #bc13fe;">AI</span></div>
+                <h1 class="auth-title">Create Account</h1>
+                <p class="auth-subtitle">Join our security network</p>
+            </div>
+
+            <div class="error-message" id="register-error" data-testid="text-register-error"></div>
+            <div class="success-message" id="register-success" data-testid="text-register-success"></div>
+
+            <form id="register-form" data-testid="form-register">
+                <div class="form-group">
+                    <span class="form-icon">👤</span>
+                    <input type="text" class="form-input" id="register-username" placeholder=" " required data-testid="input-register-username">
+                    <label class="form-label">Username</label>
+                </div>
+                <div class="form-group">
+                    <span class="form-icon">✉️</span>
+                    <input type="email" class="form-input" id="register-email" placeholder=" " required data-testid="input-register-email">
+                    <label class="form-label">Email</label>
+                </div>
+                <div class="form-group">
+                    <span class="form-icon">🔒</span>
+                    <input type="password" class="form-input" id="register-password" placeholder=" " required minlength="6" data-testid="input-register-password">
+                    <label class="form-label">Password</label>
+                </div>
+                <button type="submit" class="btn-auth" id="register-btn" data-testid="btn-register-submit">
+                    <span class="loader"></span>
+                    <span class="btn-text">Create Account</span>
+                </button>
+            </form>
+
+            <div class="auth-switch">
+                Already have an account? <a href="#" id="show-login" data-testid="link-show-login">Sign in</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/auth.js"></script>
+</body>
+</html>

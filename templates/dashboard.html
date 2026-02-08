@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CyberShield AI</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+</head>
+<body>
+    <div class="cyber-grid"></div>
+
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="/" class="sidebar-logo">CYBERSHIELD<span style="color: #bc13fe;">AI</span></a>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-testid="nav-overview">
+                <span class="nav-icon">📊</span>
+                <span>Overview</span>
+            </a>
+            <a href="#" class="nav-item" data-testid="nav-scans">
+                <span class="nav-icon">🔍</span>
+                <span>Scan History</span>
+            </a>
+            <a href="#" class="nav-item" data-testid="nav-reports">
+                <span class="nav-icon">📝</span>
+                <span>Reports</span>
+            </a>
+            <a href="#" class="nav-item" data-testid="nav-settings">
+                <span class="nav-icon">⚙️</span>
+                <span>Settings</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="user-avatar" id="user-avatar" data-testid="text-user-avatar">U</div>
+                <div class="user-details">
+                    <div class="user-name" id="user-name" data-testid="text-user-name">Loading...</div>
+                    <div class="user-email" id="user-email" data-testid="text-user-email">Loading...</div>
+                </div>
+            </div>
+            <button class="btn-logout" id="logout-btn" data-testid="btn-logout">
+                <span class="nav-icon">🚪</span> Logout
+            </button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="dashboard-header">
+            <h1 class="dashboard-title">Security Dashboard</h1>
+            <p class="dashboard-subtitle">Monitor and protect your Android devices</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon blue">🔍</div>
+                </div>
+                <div class="stat-value" id="total-scans" data-testid="text-total-scans">0</div>
+                <div class="stat-label">Total Scans</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon green">✅</div>
+                </div>
+                <div class="stat-value" id="clean-files" data-testid="text-clean-files">0</div>
+                <div class="stat-label">Clean Files</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon red">⚠️</div>
+                </div>
+                <div class="stat-value" id="threats-detected" data-testid="text-threats-detected">0</div>
+                <div class="stat-label">Threats Detected</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon purple">🛡️</div>
+                </div>
+                <div class="stat-value" id="protection-rate" data-testid="text-protection-rate">100%</div>
+                <div class="stat-label">Protection Rate</div>
+            </div>
+        </div>
+
+        <div class="scanner-section">
+            <h2 class="scanner-title">Malware Scanner</h2>
+            <p class="scanner-desc">Launch our advanced AI-powered malware detection system to analyze APK files and identify potential threats.</p>
+            <button class="btn-scanner" id="launch-scanner" data-testid="btn-launch-scanner">
+                <span class="scanner-icon">🚀</span>
+                Launch Malware Scanner
+            </button>
+        </div>
+
+        <div class="history-section">
+            <div class="history-header">
+                <h3 class="history-title">Recent Scan History</h3>
+            </div>
+            <div class="table-container">
+                <table class="scan-table" data-testid="table-scans">
+                    <thead>
+                        <tr>
+                            <th>File Name</th>
+                            <th>Status</th>
+                            <th>Threat Level</th>
+                            <th>Details</th>
+                            <th>Scanned At</th>
+                        </tr>
+                    </thead>
+                    <tbody id="scans-body" data-testid="table-scans-body">
+                        <tr>
+                            <td colspan="5">
+                                <div class="empty-state">
+                                    <div class="empty-icon">📋</div>
+                                    <p>No scans yet. Launch the scanner to analyze files.</p>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
