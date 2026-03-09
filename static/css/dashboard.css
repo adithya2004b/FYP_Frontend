@@ -18,6 +18,9 @@
   --warning: #ffaa00;
 }
 
+
+
+
 * {
   margin: 0;
   padding: 0;
@@ -45,7 +48,7 @@ body {
   pointer-events: none;
   z-index: -1;
 }
-
+/* 
 .sidebar {
   width: 280px;
   background: var(--bg-sidebar);
@@ -58,7 +61,7 @@ body {
   left: 0;
   height: 100vh;
   z-index: 100;
-}
+} */
 
 .sidebar-header {
   margin-bottom: 3rem;
@@ -74,9 +77,9 @@ body {
   display: block;
 }
 
-.sidebar-nav {
+/* .sidebar-nav {
   flex: 1;
-}
+} */
 
 .nav-item {
   display: flex;

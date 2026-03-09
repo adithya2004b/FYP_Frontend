@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard - CyberShield AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link rel="stylesheet" href="/static/css/dashboard.css">
     <link rel="icon" type="image/png" href="/static/favicon.png">
+    
+    
 </head>
 <body>
-    <div class="cyber-grid"></div>
+    <!-- <div class="cyber-grid"></div>
 
     <div class="loading-overlay" id="loading-overlay">
         <div class="loading-spinner"></div>
@@ -36,10 +39,10 @@
                 <span class="nav-icon">⚙️</span>
                 <span>Settings</span>
             </a>
-        </nav>
+        </nav> -->
 
-        <div class="sidebar-footer">
-            <div class="user-info">
+        <!-- <div class="sidebar-footer"> -->
+            <!-- <div class="user-info">
                 <div class="user-avatar" id="user-avatar" data-testid="text-user-avatar">U</div>
                 <div class="user-details">
                     <div class="user-name" id="user-name" data-testid="text-user-name">Loading...</div>
@@ -49,8 +52,8 @@
             <button class="btn-logout" id="logout-btn" data-testid="btn-logout">
                 <span class="nav-icon">🚪</span> Logout
             </button>
-        </div>
-    </aside>
+        </div> -->
+    <!-- </aside> -->
 
     <main class="main-content">
         <div class="dashboard-header">
@@ -58,7 +61,7 @@
             <p class="dashboard-subtitle">Monitor and protect your Android devices</p>
         </div>
 
-        <div class="stats-grid">
+        <!-- <div class="stats-grid">
             <div class="stat-card">
                 <div class="stat-header">
                     <div class="stat-icon blue">🔍</div>
@@ -87,7 +90,7 @@
                 <div class="stat-value" id="protection-rate" data-testid="text-protection-rate">100%</div>
                 <div class="stat-label">Protection Rate</div>
             </div>
-        </div>
+        </div> -->
 
         <div class="scanner-section">
             <h2 class="scanner-title">Malware Scanner</h2>
@@ -97,8 +100,34 @@
                 Launch Malware Scanner
             </button>
         </div>
+        
 
-        <div class="history-section">
+     <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="2000">
+      <img src="../static/archi.jpeg" class="d-block w-85" style="height:500px;width: 1200px;" alt="Architecture_Diagram">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="../static/intermediate.jpeg" class="d-block w-85" style="height:500px;width: 1200px;" alt="Intermediate_Representation">
+    </div>
+    <div class="carousel-item">
+      <img src="../static/indicators.jpeg" class="d-block w-85" style="height:500px;width: 1200px;" alt="Indicators">
+    </div>
+    <div class="carousel-item">
+      <img src="../static/sensitive_apis.jpeg" class="d-block w-55" style="height:500px;width: 1200px;" alt="Sensitive_APIs">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+        <!-- <div class="history-section">
             <div class="history-header">
                 <h3 class="history-title">Recent Scan History</h3>
             </div>
@@ -125,9 +154,23 @@
                     </tbody>
                 </table>
             </div>
+        </div> -->
+        <br>
+        <br>
+           <div class="user-info">
+                <div class="user-avatar" id="user-avatar" data-testid="text-user-avatar">U</div>
+                <div class="user-details">
+                    <div class="user-name" id="user-name" data-testid="text-user-name">Loading...</div>
+                    <div class="user-email" id="user-email" data-testid="text-user-email">Loading...</div>
+                </div>
+            </div>
+            <button class="btn-logout" id="logout-btn" data-testid="btn-logout">
+                <span class="nav-icon">🚪</span> Logout
+            </button>
         </div>
     </main>
 
     <script src="/static/js/dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 </body>
 </html>
